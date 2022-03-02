@@ -4,13 +4,44 @@ While data providers can use the web interface of the Data Lake to upload data, 
 
 **Streams** are used to group full dumps and subsequent incremental updates and deletes together. Each organization can have many associated streams, but only one default stream. The default stream indicates the current active dump for a given organization, used in other parts of the Data Lake (e.g. harvesting and statistics). You can create new streams from your organization page; only the stream name is required.
 
-# Uploading a new "full dum"
+# Uploading a new "full dump"
 
 ## API documentation 
 
-| Method | URL template (replace $ORG_CODE with your organization code) | Description |
-| ---- | ---- | --- |
-| POST | https://pod.stanford.edu/organizations/$ORG_CODE/uploads | Upload a file or files to the default stream, or a given stream |
-| --- | --- | --- |
+### Upload a file or files to the default stream, or a given stream
 
+* URL: `https://pod.stanford.edu/organizations/$ORG_CODE/uploads` (replace $ORG_CODE with your organization code)
+* Method: `POST`
+
+| Parameter name | Required? |  Description |
+| --- | --- | --- |
+| `upload[files][]` | ✅ | Attach one or more files; see the data documentation for more information about accepted file types. Each uploaded file SHOULD include a Content-Type (one of: `application/marc`, `application/marcxml+xml`, or `text/plain` (for plain text deletes)). | 
+| `upload[url]` | ✅ | "Upload" from an external URL; POD will attempt to download the file from this URL |
+| `stream` | (optional) | a locally-defined value used to group multiple uploads together |
+
+### Mark a named stream as default stream
+
+* URL: `https://pod.stanford.edu/organizations/$ORG_CODE/streams/make_default?stream=$STREAM_ID` (replace $ORG_CODE with your organization code and $STREAM_ID the named stream identifier)
+* Method: `POST`
+
+| Parameter name | Required? |  Description |
+| --- | --- | --- | 
+| `stream` |  ✅  | a locally-defined value (see above); by making the stream the "default", it will be exposed for harvesting | 
+
+## Full example
+
+
+    # Set up some environment information (and, in reality, consider protecting your ACCESS_TOKEN by some means)
+    $ export ORG_CODE="..." # put your organization code (e.g. 'stanford')
+    $ export ACCESS_TOKEN="..." # put your access token here
+    $ export STREAM_ID=$(date +%F) #  or some other identifier for the stream
+
+    # Upload the e.g. MARC21 files in the current directory in a single upload
+    $ ls -d * | xargs -I{} printf "\-F 'upload[files][]=@%s;type=application/marc' " {} | xargs curl -H "Authorization: Bearer $ACCESS_TOKEN" --url https://pod.stanford.edu/organizations/$ORG_CODE/uploads?stream=$STREAM_ID
+    # use application/marcxml+xml for MARCXML, and text/plain for newline-delimited deletes.
+
+    # OR, upload multiple files in parallel
+    $ ls -d * | xargs -I{} curl -F 'upload[files][]=@{};type=application/marc' -H 'Authorization: Bearer $ACCESS_TOKEN' --url https://pod.stanford.edu/organizations/$ORG_CODE/uploads?stream=$STREAM_ID
+    # Make the full dump available for harvesting
+    $ curl -X POST -H "Authorization: Bearer $ACCESS_TOKEN" --url https://pod.stanford.edu/organizations/$ORG_CODE/streams/make_default?stream=$STREAM_ID
 
