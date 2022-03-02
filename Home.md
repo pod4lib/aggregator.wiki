@@ -9,4 +9,5 @@ The POD Data Lake is an open source system to aggregate MARC bibliographic and h
 
 ## Data consumer documentation
 
-tbd
+* [[Harvesting using ResourceSync]] 
+* Harvesting using OAI-PMH (to be implemented)
