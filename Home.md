@@ -4,6 +4,8 @@ The POD Data Lake is an open source system to aggregate MARC bibliographic and h
 
 ## Data provider documentation
 
+* [Data requirements]()
+
 ## Data consumer documentation
 
 tbd
