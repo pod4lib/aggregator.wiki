@@ -8,7 +8,9 @@ While data providers can use the web interface of the Data Lake to upload data, 
 
 ## API documentation 
 
-| Method | URL template (replace $ORG_CODE with your organization code | Description |
+| Method | URL template (replace $ORG_CODE with your organization code) | Description |
 | ---- | ---- | --- |
 | POST | https://pod.stanford.edu/organizations/$ORG_CODE/uploads | Upload a file or files to the default stream, or a given stream |
+| --- | --- | --- |
+
 
