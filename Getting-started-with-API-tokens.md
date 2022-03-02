@@ -2,6 +2,8 @@ Many users of the POD Data Lake, regardless of whether they are data providers o
 
 **Note:** Tokens are like passwords and should be treated as such - don't place them in public documents, or in public source code repositories.
 
+## Creating tokens
+
 1. Log into the [POD Data Lake](https://pod.stanford.edu/) with your personal username and password. 
 1. Navigate to your organization's dashboard page and look for the "Organization management section"
 1. In this section, there will be an "Access Tokens" panel. Click the "Manage tokens" button within it. 
@@ -11,3 +13,13 @@ Many users of the POD Data Lake, regardless of whether they are data providers o
     * **upload-only**: The token can be used only for uploads; it will not work for downloads
     * **download-only**: The token can be used only for downloads; it will not work for uploads. Recommended if you are regularly fetching batches of records.
 1. You will be returned to your organization's "Manage tokens" page, and you should see the new token on a line by itself. Copy the token and save it somewhere safe to use in your scripts or batch processes.
+
+## Managing and revoking tokens
+
+You may want to revoke (delete or retire) a token if it's no longer used, or if it has been compromised. 
+
+1. Log into the [POD Data Lake](https://pod.stanford.edu/) with your personal username and password. 
+1. Navigate to your organization's dashboard page and look for the "Organization management section"
+1. In this section, there will be an "Access Tokens" panel. Click the "Manage tokens" button within it. 
+1. On line for the appropriate token, click the "Revoke" button. You will be asked to confirm that you want to revoke that token. 
+1. You should see a message that says "Token was successfully destroyed." That token will no longer work for authentication.
