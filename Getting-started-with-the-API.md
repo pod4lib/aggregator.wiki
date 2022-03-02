@@ -1,0 +1,13 @@
+Many users of the POD Data Lake, regardless of whether they are data providers or data consumers, will want to interact with its API. To do so, you will need to create an **access token**, which is provided by the Data Lake at the level of individual organizations (data providers).
+
+**Note:** Tokens are like passwords and should be treated as such - don't place them in public documents, or in public source code repositories.
+
+1. Log into the [POD Data Lake](https://pod.stanford.edu/) with your personal username and password. 
+1. Navigate to your organization's dashboard page and look for the "Organization management section"
+1. In this section, there will be an "Access Tokens" panel. Click the "Manage tokens" button within it. 
+1. By default, your organization will not have an existing access token. To create one, click the "Create token" button.
+1. In the "New token" page, select an optional label for the token (e.g. `batch upload`) and select the scope for the token before you click "Create token." Scope is defined as follows:
+  * **all**: The token can be used for uploads and downloads
+  * **upload-only**: The token can be used only for uploads; it will not work for downloads
+  * **download-only**: The token can be used only for downloads; it will not work for uploads. Recommended if you are regularly fetching batches of records.
+1. You will be returned to your organization's "Manage tokens" page, and you should see the new token on a line by itself. Copy the token and save it somewhere safe to use in your scripts or batch processes.
