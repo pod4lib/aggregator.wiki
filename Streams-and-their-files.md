@@ -40,7 +40,7 @@ A second full dump placed into a stream may not be understood as expected
 if IDs for records in previous files and not in the new full dump
 are not explicitly deleted.
 For example, a full dump with IDs 1, 2, 3, and 4, followed by a
-full dump with IDs 1, 2, and 5, will be understood as a set of records
+full dump in the same stream with IDs 1, 2, and 5, will be understood as a set of records
 with IDs 1, 2, 3, 4, and 5 (where the contents of the records with IDs
 1, 2, and 5 match their contents in the second full dump, and the contents
 of the records with IDs 3 and 4 match their contents in the first full dump.)
