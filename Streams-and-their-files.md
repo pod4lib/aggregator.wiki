@@ -54,10 +54,10 @@ without requiring deletions.
 There is currently no guarantee on how files with errors (that is,
 with data that cannot be properly processed) will be interpreted.
 They may be entirely ignored; some of the data but not all of it
-may be incorporated into normalized dumps or other exports;
+may be incorporated into normalized files or other derivatives and exports;
 some or all of the data may be incorporated but interpreted
 differently than the uploader intends; or some or all of the data
-might be processed later than the data in previously uploaded files.
+might be processed later than the data in subsequently uploaded files.
 The POD project may need to clarify the semantics of processing files
 with errors in the future.
 
