@@ -2,7 +2,7 @@ While data providers can use the web interface of the Data Lake to upload data, 
 
 # Streams
 
-**Streams** are used to group full dumps and subsequent incremental updates and deletes together. Each organization can have many associated streams, but only one default stream. The default stream indicates the current active dump for a given organization, used in other parts of the Data Lake (e.g. harvesting and statistics). You can create new streams from your organization page; only the stream name is required.
+**Streams** are used to group full dumps and subsequent incremental updates and deletes together. Each organization can have many associated streams, but only one default stream. The default stream indicates the current active dump for a given organization, used in other parts of the Data Lake (e.g. harvesting and statistics). You can create new streams from your organization page; only the stream name is required.  Information on how streams are interpreted can be found under [[Streams and their files]].
 
 # Uploading a new "full dump"
 
