@@ -17,7 +17,7 @@ that file packagings be processable as a stream (gzipped files are;
 tar files might not be), so that they do not need to be completely
 unpacked or parsed before they can be processed.
 
-## Full and incremental dumps
+## Full dumps and incremental updates
 
 Normally, the oldest files in a stream represent a full dump, and
 later files indicate incremental additions, changes, and deletions.
@@ -25,8 +25,8 @@ There is, however, no technical difference between files uploaded
 as part of a full dump, and files uploaded as incremental updates.
 Accepted formats for uploaded files can be found under [[Data requirements]].
 
-A default stream should not contain only an incremental dump. If it does,
-the incremental dump will be interpreted as a full dump. Incremental
+A default stream should not contain only an incremental update. If it does,
+the incremental update will be interpreted as a full dump. Incremental
 updates to a full dump should be placed in the same stream as the full
 dump to be properly understood.
 
