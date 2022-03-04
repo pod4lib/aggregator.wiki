@@ -6,7 +6,7 @@ the full holdings an organization intends to expose to Reshare and
 other peers.  The full set of holdings is represented by the files
 in the stream that contain new records, changed records, and deleted
 records, processed in the order in which the files were uploaded.
-(Times of upload are available in the stream listings.)
+(Times of upload are available in the stream listings. Default streams, and the mechanics of creating streams and uploading files to them, are further discussed under [[Uploading data using the API]].)
 
 The order of processing of multiple files embedded in the same uploaded
 file (such as a tar or zip file) is not well-defined.  We therefore
