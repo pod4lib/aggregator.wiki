@@ -10,7 +10,7 @@ POD accepts data in several different formats for MARC full dumps/deltas and del
 
 ## Primary requirements
 
-* All MARC records MUST contain a `001` field as their record identifier.
+* All MARC records MUST contain a `001` field as with a unique record identifier (unique within their institution). This should be your ILS system number and not an OCLC number. 
 * MARC data MAY contain non-standard fields or subfield codes. These fields or subfields MAY be removed or normalized for downstream use.
 
 ## Full dump formats
