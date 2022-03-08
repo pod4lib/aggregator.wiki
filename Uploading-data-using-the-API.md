@@ -1,4 +1,4 @@
-While data providers can use the web interface of the Data Lake to upload data, you will probably want to upload your data regularly using the Data Lake.
+While data providers can use the web interface of the Data Lake to upload data, you will probably want to upload your data regularly using the API.
 
 # Streams
 
