@@ -43,5 +43,5 @@ The Data Lake also supports the ability to upload a "delete" file for a stream. 
 | Format | Notes |
 | ------ | ----- |
 | `text/plain` | A new-line delimited text file, either with a file name ending in .del.txt, .del, .delete or uploaded to the API (using e.g. curl) with the `text/plain` mime type (e.g. `curl -F 'upload[files][]=@20201209-deletes.del;type=text/plain'`) <br/> Each line should consist of a marc001 identifier that should be deleted |
-| MARC21 binary | Record specified as deleted by using `d` in position `05` in the MARC Leader<br/>At a minimum, each record should also contain a MARC 001 field identifying the record to delete<br/>See other MARC data notes above |
+| MARC21 binary (`application/marc`) | Record specified as deleted by using `d` in position `05` in the MARC Leader<br/>At a minimum, each record should also contain a MARC 001 field identifying the record to delete<br/>See other MARC data notes above |
 | MARCXML | Record specified as deleted by using `d` in position `05` in the MARC Leader<br/>At a minimum, each record should also contain a MARC 001 field identifying the record to delete<br/>See other MARC data notes above |
