@@ -6,7 +6,7 @@ the full holdings an organization intends to expose to Reshare and
 other peers.  The full set of holdings is represented by the files
 in the stream that contain new records, changed records, and deleted
 records, processed in the order in which the files were uploaded.
-(Full dumps and deltas are displayed in the aggregator user interface with their timestamp in order from oldest to newest. Likewise, ResourceSync's response to a request for a resource list of normalized data lists the available full dumps and delta in order from oldest to newest and contains a `lastmod` field containing a timestamp that can be used to determine processing order. Default streams, and the mechanics of creating streams and uploading files to them, are further discussed under [[Uploading data using the API]].)
+(Full dumps and deltas are displayed in the aggregator user interface with their timestamp in order from oldest to newest. Likewise, ResourceSync's response to a request for a resource list of normalized data lists the available full dumps and deltas in order from oldest to newest and contains a `lastmod` field containing a timestamp that can be used to determine processing order. Default streams, and the mechanics of creating streams and uploading files to them, are further discussed under [[Uploading data using the API]].)
 
 The order of processing of multiple files embedded in the same uploaded
 file (such as a tar or zip file) is not well-defined.  We therefore
