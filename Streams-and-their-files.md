@@ -54,17 +54,15 @@ without requiring deletions.
 
 ## Errors
 
-There is currently no guarantee on how files with errors (that is,
-with data that cannot be properly processed) will be interpreted.
-They may be entirely ignored; some of the data but not all of it
-may be incorporated into normalized files or other derivatives and exports;
-some or all of the data may be incorporated but interpreted
-differently than the uploader intends; or some or all of the data
-might be processed later than the data in subsequently uploaded files.
-The POD project may need to clarify the semantics of processing files
-with errors in the future.
+Only files marked as `:success` (green check mark) and `:deletes` (trash can) are processed for generating full dumps and deltas.
 
-For now, uploaders with files that they
+The uploaded file's status is only exposed via the UI. The ResourceSync API lists all the uploaded files (including files with problems) and all the normalized full and delta dumps (which would not include files/records/deletes with problems).
+
+Background jobs that encounter processing errors (Sidekiq goes down, uncaught error, etc.) may be retried multiple times before giving up. Generation of full and delta dumps relies on the file's upload timestamp and not the order of processing success by sidekiq.
+
+Files that cannot be identified as MARCXML or MARC21 will be ignored when full dumps and deltas are generated.
+
+Uploaders with files that they
 are not sure will be processed as intended may want to test them by
 uploading them to a non-default stream and seeing how they are processed.
 If files with errors are uploaded to a default stream, uploaders may
