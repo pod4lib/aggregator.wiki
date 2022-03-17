@@ -33,6 +33,7 @@ POD accepts data in several different formats for MARC full dumps/deltas and del
 | XML parsing error: Unescaped '<' not allowed in attributes values | Some systems fail to perform XML encoding on tags or subfield codes. Ensure your XML file is valid. |
 | XML parsing error: Input is not proper UTF-8, indicate encoding !Bytes: 0xA0 0x4D 0x75 0x73 | This is likely caused by non-UTF8 data appearing in MARC21 records (that claim to use UTF-8, even.). Correct any character encoding issues present in the file. |
 | MARC::DataField objects can't have ControlField tag '000') | MARC fields 000 - 009 MUST be control fields, and MARC fields 010 - 999 MUST be data fields | 
+|unacceptable file format|File cannot be identified as MARCXML, MARC21, or a delete. Ensure the files you upload conform to the data specifications.|
 
 # Record delete data
 
