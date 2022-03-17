@@ -54,8 +54,6 @@ without requiring deletions.
 
 ## Errors
 
-Only files marked as `:success` (green check mark) and `:deletes` (trash can) are processed for generating full dumps and deltas.
-
 The uploaded file's status is only exposed via the UI. The ResourceSync API lists all the uploaded files (including files with problems) and all the normalized full and delta dumps (which would not include files/records/deletes with problems).
 
 Background jobs that encounter processing errors (Sidekiq goes down, uncaught error, etc.) may be retried multiple times before giving up. Generation of full and delta dumps relies on the file's upload timestamp and not the order of processing success by sidekiq.
