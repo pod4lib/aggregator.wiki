@@ -1,4 +1,6 @@
-# Streams and their files (DRAFT)
+# Streams and their files 
+
+_This guidance (in particular, the expectation that a default stream will include a full dump) can now be considered standard expectations for POD data providers.  We may continue to update it with clarifications, examples, and/or diagrams, but the basic requirements will continue to hold.  See the "Getting Help" section of our Wiki [[Home]] if you have questions._ 
 
 Streams represent a set of records associated with an organization.
 For the POD-Reshare project, the default stream is assumed to represent
