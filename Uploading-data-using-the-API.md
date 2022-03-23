@@ -2,7 +2,7 @@ While data providers can use the POD Aggregator's web interface to upload data, 
 
 # Streams
 
-**Streams** are used to group full dumps and subsequent incremental updates and deletes together. Each organization can have many associated streams, but only one default stream. The default stream indicates the current active dump for a given organization, used in other parts of the Data Lake (e.g. harvesting and statistics). You can create new streams from your organization page; only the stream name is required.  Information on how streams are interpreted can be found under [[Streams and their files]].
+**Streams** are used to group full dumps and subsequent incremental updates and deletes together. Each organization can have many associated streams, but only one default stream. The default stream indicates the current active dump for a given organization. It is used in other parts of the Aggregator (e.g. harvesting and statistics). You can create new streams from your organization page; only the stream name is required.  Information on how streams are interpreted can be found under [[Streams and their files]].
 
 # Uploading a new "full dump"
 
@@ -17,7 +17,7 @@ While data providers can use the POD Aggregator's web interface to upload data, 
 | --- | --- | --- |
 | `upload[files][]` | ✅ | Attach one or more files; see the data documentation for more information about accepted file types. Each uploaded file SHOULD include a Content-Type (one of: `application/marc`, `application/marcxml+xml`, or `text/plain` (for plain text deletes)). | 
 | `upload[url]` | ✅ | "Upload" from an external URL; POD will attempt to download the file from this URL |
-| `stream` | (optional) | a locally-defined value used to group multiple uploads together |
+| `stream` | (optional) | a locally-defined value used to group multiple uploads together. If omitted, the uploads are placed in the current default stream |
 
 ### Mark a named stream as default stream
 
