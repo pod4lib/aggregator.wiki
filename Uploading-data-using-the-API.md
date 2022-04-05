@@ -4,6 +4,10 @@ While data providers can use the POD Aggregator's web interface to upload data, 
 
 **Streams** are used to group full dumps and subsequent incremental updates and deletes together. Each organization can have many associated streams, but only one default stream. The default stream indicates the current active dump for a given organization. It is used in other parts of the Aggregator (e.g. harvesting and statistics). You can create new streams from your organization page; only the stream name is required.  Information on how streams are interpreted can be found under [[Streams and their files]].
 
+# Testing Sending Data to POD
+
+If you want to test sending data to POD without impacting your default stream you can do so by creating a new named stream that is not the default. It may be useful to name it something that identifies it as a test stream, such as "Test Stream 2022-04-05." You can then send test data to this stream without impacting your default stream.
+
 # Uploading a new "full dump"
 
 ## API documentation 
