@@ -6,7 +6,7 @@ While data providers can use the POD Aggregator's web interface to upload data, 
 
 # Testing Sending Data to POD
 
-If you want to test sending data to POD without impacting your default stream you can do so by creating a new named stream that is not the default. It may be useful to name it something that identifies it as a test stream, such as "Test Stream 2022-04-05." You can then send test data to this stream without impacting your default stream.
+If you want to test sending data to POD without impacting your default stream you can do so by creating a new named stream that is not the default. It may be useful to name it something that identifies it as a test stream, such as "Test Stream 2022-04-05." You can then send test data to this stream without impacting your default stream. When sending data via the API you will need to specify the name of the stream using the optional `stream` parameter ([documented below](https://github.com/pod4lib/aggregator/wiki/Uploading-data-using-the-API#api-documentation)), otherwise the data will be added to the default stream.
 
 # Uploading a new "full dump"
 
