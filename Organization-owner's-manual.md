@@ -26,8 +26,11 @@ owner privileges to other members of the organization, using the
 When logged in, organization owners can find a link labeled "Manage 
 organization" near the lower right corner of the POD Aggregator
 home page, as one of the links under the "Quick actions" header.
-Following the "Manage organization" link will take them to the
-"Manage organization" page, which has four tabs of controls
+Owners can also may find such a link near the upper right hand corner
+of some pages showing the organization's default stream files.
+
+Following the "Manage organization" link, wherever it is,
+will take users to the "Manage organization" page, which has four tabs of controls
 labeled "Users", "Access tokens", "Organization details", and
 "Provider details".
 
@@ -35,7 +38,11 @@ labeled "Users", "Access tokens", "Organization details", and
 
 The "Users" tab lets organization owners see who is a member of their organization, invite others to be users in the organization, remove users in the organization, and grant and revoke ownership privileges for organization members.
 
-[more to come]
+Owners can **invite new users** by selecting the "Invite new user to organization" button in the Users tab.  They will be prompted to enter the email address, which will send an email invitation to that address.  The email will include a link that recipients can select to accept the invitation.
+
+Owners can **view a list of organization members** further down on the page.  The list shows email addresses, names, and possibly titles of each user that is a member of the organization.  The list also shows which members have owner privileges.  Owners can **grant or revoke owner privilieges** for any member by clicking on the slider icon in the "Is Owner" column and the row listing the member. 
+
+Owners can also **remove users** from their organization by selecting the "Remove User" button in their row.   Note that this may remove the user from the POD system entirely.  Owners should be careful, therefore, not to remove users without being sure of their action, since reinstating them is not as easy as removing them. 
   
 ### "Access tokens" tab
 
