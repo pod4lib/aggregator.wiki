@@ -36,7 +36,7 @@ labeled "Users", "Access tokens", "Organization details", and
 
 ### "Users" tab
 
-The "Users" tab lets organization owners see who is a member of their organization, invite others to be users in the organization, remove users in the organization, and grant and revoke ownership privileges for organization members.
+The "Users" tab lets organization members see who is a member of their organization, and their contact details.  Organization owners can also invite others to be users in the organization, remove users in the organization, and grant and revoke ownership privileges for organization members.
 
 Owners can **invite new users** by selecting the "Invite new user to organization" button in the Users tab.  They will be prompted to enter the email address, which will send an email invitation to that address.  The email will include a link that recipients can select to accept the invitation.
 
@@ -46,7 +46,7 @@ Owners can also **remove users** from their organization by selecting the "Remov
   
 ### "Access tokens" tab
 
-[to come]
+The "Access token" tab lets organization members see and copy access tokens used to authenticate API operations.  Organization owners can also create new tokens and revoke existing ones.
 
 ### "Organization details" tab
 
