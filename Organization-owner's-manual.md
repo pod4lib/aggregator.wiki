@@ -50,8 +50,12 @@ The "Access token" tab lets organization members see and copy access tokens used
 
 ### "Organization details" tab
 
-[to come]
+The "Provider details" tab lets logged-in users see details about the organization.  Organization owners can edit these details, to change how the organization is displayed or handled in the POD aggregator.
+
+[more to come]
 
 ### "Provider details" tab
 
-[to come]
+The "Provider details" tab lets logged-in users see certain details about the data the organization provides.  The POD Aggregator uses some of these details to produce normalized files from the organization's file uploads, and data consumers might also find some of these details useful in interpreting and processing data they consume from this organization.  Organization owners can also edit provider details.  This tab might not be available for organizations that are not data providers.
+
+[more to come]  
