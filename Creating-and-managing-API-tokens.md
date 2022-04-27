@@ -1,4 +1,4 @@
-Many users of the POD Aggregator, regardless of whether they are data providers or data consumers, will want to interact with its API. To do so, you will need to create an **access token**, which is provided by the Aggregator at the level of individual organizations (data providers).
+Many users of the POD Aggregator, regardless of whether they are data providers or data consumers, will want to interact with its API. To do so, you will need to create an **access token**, which is provided by the Aggregator at the level of individual organizations (data providers).  You will need to have Organization owner privileges (or POD administrator privileges) to do this for your organization.  (If you are an organization owner, you may also want to consult our [[Organization owner's manual]].)
 
 **Note:** Tokens are like passwords and should be treated as such - don't place them in public documents, or in public source code repositories.
 
