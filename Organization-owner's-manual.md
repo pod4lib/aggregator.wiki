@@ -46,7 +46,7 @@ Owners can also **remove users** from their organization by selecting the "Remov
   
 ### "Access tokens" tab
 
-The "Access token" tab lets organization members see and copy access tokens used to authenticate API operations.  Organization owners can also create new tokens and revoke existing ones.
+The "Access token" tab lets organization members see and copy access tokens used to authenticate [[API operations|Uploading data using the API]].  Organization owners can also **create new tokens** and **revoke existing tokens**.  The [[Creating and managing API tokens]] page describes how to create and revoke tokens.
 
 ### "Organization details" tab
 
