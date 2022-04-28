@@ -50,9 +50,19 @@ The "Access token" tab lets organization members see and copy access tokens used
 
 ### "Organization details" tab
 
-The "Provider details" tab lets logged-in users see details about the organization.  Organization owners can edit these details, to change how the organization is displayed or handled in the POD aggregator.
+The "Provider details" tab lets logged-in users see details about the organization.  Organization owners can edit these details, to change how the organization is displayed or handled in the POD aggregator.  Pressing the "Update organization details" button near the bottom of the page will save whatever changes the organization owner makes to the details.  The specific fields and their effects are described below.
 
-[more to come]
+Filling in the **Name** text box will change the name of the provider as shown in the application.  You generally will not need to change this, unless your institution's name changes or you wish to use a different form of its name.  (Short names are generally preferred as fitting better in some of the display tables; e.g. "Penn" instead of "University of Pennsylvania".)
+
+Filling in the **Slug** text box will change the slug for the provider.  The slug is a short alphanumeric code used in some files and other internal operations, and is often a lowercased and/or abbreviated version of the Name.  (For example, "jhu" might be the slug for John Hopkins.)  To avoid possible confusion in file naming or processing, it is usually best not to change a provider's slug once established. [is/should this be reserved for POD admins, then?]
+
+Filling in the **Code** text box... [more to come]
+
+Filling in the **POD contact for this organization** text box... [more to come]
+
+The **Provider** checkbox is checked for Provider organizations.  Unchecking the box means the organization will not be considered a data provider.  It might be unable to upload files for consumption when this box is unchecked.  Owners should avoid unchecking the box, then, unless their organization is no longer providing bibliographic records to POD.  [is/should this be reserved for POD admins, then?]
+
+Organization owners can change the **icon** that gets displayed with their organization name by pressing the Browse button near the "Choose icon file" message, and selecting a file from their computer with the icon they wish to use.  [What rules, e.g. for size, format, or color, should be followed here?]
 
 ### "Provider details" tab
 
