@@ -56,9 +56,9 @@ Filling in the **Name** text box will change the name of the provider as shown i
 
 Filling in the **Slug** text box will change the slug for the provider.  The slug is a short alphanumeric code used in some files and other internal operations, and is often a lowercased and/or abbreviated version of the Name.  (For example, "jhu" might be the slug for John Hopkins.)  To avoid possible confusion in file naming or processing, it is usually best not to change a provider's slug once established. [is/should this be reserved for POD admins, then?]
 
-Filling in the **Code** text box... [more to come]
+Filling in the **Code** text box will change the recorded MARC organization code for the provider.  MARC organization codes are set by national libraries.  Codes for libraries in the United States and many other countries can be found in [this Library of Congress online database](https://www.loc.gov/marc/organizations/org-search.php).
 
-Filling in the **POD contact for this organization** text box... [more to come]
+Filling in the **POD contact for this organization** text box will change email address displayed to POD users that they can use to contact this organization.  This text box should contain exactly one email address.
 
 The **Provider** checkbox is checked for Provider organizations.  Unchecking the box means the organization will not be considered a data provider.  It might be unable to upload files for consumption when this box is unchecked.  Owners should avoid unchecking the box, then, unless their organization is no longer providing bibliographic records to POD.  [is/should this be reserved for POD admins, then?]
 
