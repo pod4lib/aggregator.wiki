@@ -68,4 +68,11 @@ Organization owners can change the **icon** that gets displayed with their organ
 
 The "Provider details" tab lets logged-in users see certain details about the data the organization provides.  The POD Aggregator uses some of these details to produce normalized files from the organization's file uploads, and data consumers might also find some of these details useful in interpreting and processing data they consume from this organization.  Organization owners can also edit provider details.  This tab might not be available for organizations that are not data providers.
 
-[more to come]  
+Currently there are four properties that organization owners can edit in text boxes.  They are labeled as follows:
+
+* "What MARC field contains item-level information?" should be filled in with the three-digit MARC code for the main field that contains information on specific items in the MARC records the provider uploads.  This will often be a private use field (e.g. a 9xx or x9x field), since many libraries do not include this information directly in their native bibliographic records, but do include them in their uploaded records.
+* "Local identifier subfield" should be filled in with the single-character subfield code used in the field above for local item identifiers, if applicable.
+* "Call number subfield" should be filled in with the single-character subfield code used in the field above for an item's call number, if applicable.
+* "Local library" should be filled in with the single-character subfield code used in the field above for specifying the specific local library or collection in which an item is kept, if applicable.
+
+These properties only specify a small number of details about how providers model item information in their MARC records.   Ivy Plus data providers have also given more detailed specifications to Index Data of how they model items, holdings, lendability, and includability in the Ivy Plus BorrowDirect catalog.  We may provide editable links to these specifications in a future update.
