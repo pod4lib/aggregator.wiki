@@ -60,7 +60,7 @@ Filling in the **Code** text box will change the recorded MARC organization code
 
 Filling in the **POD contact for this organization** text box will change email address displayed to POD users that they can use to contact this organization.  This text box should contain exactly one email address.
 
-Organization owners can change the **icon** that gets displayed with their organization name by pressing the Browse button near the "Choose icon file" message, and selecting a file from their computer with the icon they wish to use.  [What rules, e.g. for size, format, or color, should be followed here?]
+Organization owners can change the **icon** that gets displayed with their organization name by pressing the Browse button near the "Choose icon file" message, and selecting a file from their computer with the icon they wish to use. 
 
 ### "Provider details" tab
 
