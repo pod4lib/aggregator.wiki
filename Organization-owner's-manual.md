@@ -1,4 +1,4 @@
-# Organization owner's manual (DRAFT)
+# Organization owner's manual
 
 Organizations in POD can have some of its members designated as owners.
 Organization owners have special privileges to manage the organization, its
@@ -25,9 +25,11 @@ owner privileges to other members of the organization, using the
 
 When logged in, organization owners can find a link labeled "Manage 
 organization" near the lower right corner of the POD Aggregator
-home page, as one of the links under the "Quick actions" header.
+home page as one of the links under the "Quick actions" header.
 Owners can also may find such a link near the upper right hand corner
 of some pages showing the organization's default stream files.
+The link may show up in a menu labeled as "Manage (name)" where (name) is the
+name of the relevant organization.
 
 Following the "Manage organization" link, wherever it is,
 will take users to the "Manage organization" page, which has four tabs of controls
@@ -50,7 +52,7 @@ The "Access token" tab lets organization members see and copy access tokens used
 
 ### "Organization details" tab
 
-The "Provider details" tab lets logged-in users see details about the organization.  Organization owners can edit these details, to change how the organization is displayed or handled in the POD aggregator.  Pressing the "Update organization details" button near the bottom of the page will save whatever changes the organization owner makes to the details.  The specific fields and their effects are described below.
+The "Organization details" tab lets logged-in users see details about the organization.  Organization owners can edit these details, to change how the organization is displayed or handled in the POD aggregator.  Pressing the "Update organization details" button near the bottom of the page will save whatever changes the organization owner makes to the details.  The specific fields and their effects are described below.
 
 Filling in the **Name** text box will change the name of the provider as shown in the application.  You generally will not need to change this, unless your institution's name changes or you wish to use a different form of its name.  (Short names are generally preferred as fitting better in some of the display tables; e.g. "Penn" instead of "University of Pennsylvania".)
 
