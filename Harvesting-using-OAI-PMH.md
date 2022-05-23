@@ -8,7 +8,10 @@ The base URL for the API server is `https://pod.stanford.edu/oai`  .  As with ot
 
 ## Discovering sets for harvesting
 
-Documentation coming soon.
+The `ListSets` verb (full URL: `https://pod.stanford.edu/oai?verb=ListSets`) shows the sets of records available for harvesting.
+
+There will be a set available for each stream that can be harvested.  Eventually, the response will include `setDescription` elements inside the returned `set` elements, indicating which stream is the current default stream for each provider institution.  This documentation will be updated with more details once this information is available in the response.)
+
 
 ## Harvesting records
 
