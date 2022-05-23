@@ -23,4 +23,5 @@ Documentation coming soon.
 | --- | --- | --- |
 | `Identify` | `https://pod.stanford.edu/oai?verb=Identify` |  Returns basic information about the server and its capabilities. |
 | `ListMetadataFormats` | `https://pod.stanford.edu/oai?verb=ListMetadataFormats` | Returns information on the metadata formats the server supports.  Currently this is just MARC XML (marc21).  Dublin Core, though required by the OAI-PMH specification, is not currently supported.  |
+| `ListIdentifiers` | `https://pod.stanford.edu/oai?verb=ListIdentifiers&metadataPrefix=marc21&set=$SET` | Like ListRecords, but returns headers instead of full records. Not yet supported.  |
 | `GetRecord` | `https://pod.stanford.edu?verb=GetRecord&identifier=$ID&metadataPrefix=marc21` | Not currently supported by the POD Aggregator OAI-PMH service.  (If implemented, it would return the contents of the record with the identifier $ID, in MARC XML format.) |
