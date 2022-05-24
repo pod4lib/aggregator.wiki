@@ -15,7 +15,33 @@ There will be a set available for each stream that can be harvested.  Eventually
 
 ## Harvesting records
 
-Documentation coming soon.
+The most up to date records for an institution will generally be in the set for its default stream.  The records in that stream can be harvested with the `ListRecords` verb.
+
+### A complete harvest from a provider institution
+
+To harvest a full set of MARC records from a set, use this URL: `https://pod.stanford.edu/oai?verb=ListRecords&metadataPrefix=marc21&set=$SET` where `$SET` is the set for the institutional stream you wish to harvest.  (It is possible, to also call `ListRecords` without a set.  However, that will return records from all sets, which will typically include a large amount of redundant data that will take a long time to deliver, so we recommend that clients not issue set-less requests.)
+
+A full harvest may include millions of records.  The OAI service will typically return no more than 1000 at a time, and then provide a resumption token that clients can use to get more records, until all records are harvested.  Resumption requests take the form
+`https://pod.stanford.edu/oai?verb=ListRecords&resumptionToken=$TOKEN` where `$TOKEN` is the resumption token returned by the server.  Each subsequent response will include a different resumption token, until all records have been returned in response to a request.
+Resumption tokens should be used in a timely manner, as their validity may eventually time out.
+
+### An incremental harvest from a provider institution
+
+Once a consumer has completed a full harvest from a particular set, it can get updates from that set without having to re-harvest the entire set, using the incremental harvesting features of OAI-PMH.
+
+A request of the form `https://pod.stanford.edu/oai?verb=ListRecords&metadataPrefix=marc21&set=$SET&from=$DATE` (where `$SET` is the set of interest and `$DATE` is the date a consumer's previous harvest began) will return all of the records that have been added, changed, or deleted since that prior harvest.  As with the full harvest above, this response will be partitioned into groups of 1000 records or less, with resumption tokens, if necessary. 
+
+Consumers may continue to make further incremental harvests as often as desired, though the increments used in POD Aggregator harvests are full days.  (Hence, there is no point on making, for example, hourly incremental harvests.)  Consumers may also re-do full harvests when desired, and the records returned will reflect the current state of the set's stream.
+
+### Changing provider institution sets
+
+More to come.
+
+
+
+
+
+ 
 
 ## Other OAI verbs
 
