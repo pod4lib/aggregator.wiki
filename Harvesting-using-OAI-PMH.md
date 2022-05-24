@@ -19,9 +19,9 @@ The most up to date records for an institution will generally be in the set for 
 
 ### A complete harvest from a provider institution
 
-To harvest a full set of MARC records from a set, use this URL: `https://pod.stanford.edu/oai?verb=ListRecords&metadataPrefix=marc21&set=$SET` where `$SET` is the set for the institutional stream you wish to harvest.  (It is possible, to also call `ListRecords` without a set.  However, that will return records from all sets, which will typically include a large amount of redundant data that will take a long time to deliver, so we recommend that clients not issue set-less requests.)
+A harvest of a full set of MARC records from a set can be requested with this URL: `https://pod.stanford.edu/oai?verb=ListRecords&metadataPrefix=marc21&set=$SET` where `$SET` is the set for the institutional stream to be harvested.  (It is also possible to call `ListRecords` without a set.  However, such a request will return records from all sets, which will typically include a large amount of redundant data that will take a long time to deliver.  We therefore recommend that clients not issue set-less requests.)
 
-A full harvest may include millions of records.  The OAI service will typically return no more than 1000 at a time, and then provide a resumption token that clients can use to get more records, until all records are harvested.  Resumption requests take the form
+A full harvest may include millions of records.  The OAI service will typically return batches of no more than 1000 records at a time, and for each batch provide a resumption token that clients can use to get more records, until all records are harvested.  Resumption requests take the form
 `https://pod.stanford.edu/oai?verb=ListRecords&resumptionToken=$TOKEN` where `$TOKEN` is the resumption token returned by the server.  Each subsequent response will include a different resumption token, until all records have been returned in response to a request.
 Resumption tokens should be used in a timely manner, as their validity may eventually time out.
 
@@ -31,11 +31,15 @@ Once a consumer has completed a full harvest from a particular set, it can get u
 
 A request of the form `https://pod.stanford.edu/oai?verb=ListRecords&metadataPrefix=marc21&set=$SET&from=$DATE` (where `$SET` is the set of interest and `$DATE` is the date a consumer's previous harvest began) will return all of the records that have been added, changed, or deleted since that prior harvest.  As with the full harvest above, this response will be partitioned into groups of 1000 records or less, with resumption tokens, if necessary. 
 
-Consumers may continue to make further incremental harvests as often as desired, though the increments used in POD Aggregator harvests are full days.  (Hence, there is no point on making, for example, hourly incremental harvests.)  Consumers may also re-do full harvests when desired, and the records returned will reflect the current state of the set's stream.
+Consumers may continue to make further incremental harvests as often as desired, though the increments used in POD Aggregator harvests are full days.  (Hence, there is no point in making, for example, hourly incremental harvests.)  Consumers may also re-do full harvests when desired, and the records returned will reflect the current state of the set's stream.
 
 ### Changing provider institution sets
 
-More to come.
+Data providers will from time to time change the stream they use as their default; for example, when they want to start a fresh stream with a new full dump of records.  (They should not make that stream default until they have fully populated that stream, however.)  Data consumers will most likely want to start harvesting from the set for that new stream, since the old set is unlikely to get further updates.  Consumers can use `ListSets` as above to discover when a provider's default set has changed.  (Details on how to detect the change in default set are forthcoming.)  They can then do a full harvest from that set to get a full, up-to-date set of records, and also do further incremental updates.
+
+There is no provision for incremental harvests between different streams or sets.  Rather, consumers will need to do a full harvest to get a complete set of records from a new default set.  (Hopefully, no provider will change its default set too often, though.  We recommend doing so no more than once a quarter if possible.)
+
+Due to the characteristics of the OAI-PMH protocol, the OAI-PMH IDs of the records in each OAI-PMH set will be different, even when they were derived from the same underlying record in the data provider's catalog.  However, it is usually possible for a harvester to tell when a record from one provider set comes from the same underlying record in a different set from the same provider.  For example, the internal record ID, as recorded in the 001 MARC field, will be the same.  (We may also construct OAI-PMH IDs in such a way that consumers can tell which records in one set correspond to records in another set.  Details are forthcoming.)
 
 
 
