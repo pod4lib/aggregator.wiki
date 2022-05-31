@@ -10,8 +10,11 @@ The base URL for the API server is `https://pod.stanford.edu/oai`  .  As with ot
 
 The `ListSets` verb (full URL: `https://pod.stanford.edu/oai?verb=ListSets`) shows the sets of records available for harvesting.
 
-There will be a set available for each stream that can be harvested.  Eventually, the response will include `setDescription` elements inside the returned `set` elements, indicating which stream is the current default stream for each provider institution.  This documentation will be updated with more details once this information is available in the response.)
+A set is available for each stream that can be harvested. The `ListSets` response includes `setDescription` elements inside the returned `set` elements.  The set description for the current default stream includes has a `dc:type` element (inside a Dublin Core element) with the exact value `default`.  (Other streams may have `dc:type` elements that may include the word "default" within a larger string, such as "former default".  Those are not current default streams.) The `dc:contributor` element in the setDescription contains the slug of the institution providing the data in the set.
 
+OAI-PMH clients can use the `dc:contributor` and `dc:type` elements to discover the current default set for institutions of interest.  For example, to find the current default set for the University of Pennsylvania libraries, a client can parse the `ListSets` response to find a set whose setDescription includes a `dc:contributor` element with value `penn` and a `dc:type` element with value `default`.
+
+Once the desired set is discovered, the client can then request records using the identifier of the applicable set, which is given in the set's `setSpec` element.
 
 ## Harvesting records
 
