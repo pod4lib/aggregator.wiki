@@ -18,8 +18,7 @@ The POD Aggregator is an open source system to aggregate MARC bibliographic and 
 ## Data consumer documentation
 
 * [[Harvesting using ResourceSync]] 
-* [[Harvesting using OAI-PMH]] (to be implemented)
-
+* [[Harvesting using OAI-PMH]]
 ## Getting help
 
 * If you need assistance as a data provider for the production data lake, please contact <pod-support@lists.stanford.edu>.
