@@ -20,7 +20,7 @@ If you want to test sending data to POD without impacting your default stream yo
 | Parameter name | Required? |  Description |
 | --- | --- | --- |
 | `upload[files][]` | ✅ (either this or `upload[url]`) | Attach one or more files; see the data documentation for more information about accepted file types. Each uploaded file SHOULD include a Content-Type (one of: `application/marc`, `application/marcxml+xml`, or `text/plain` (for plain text deletes)). | 
-| `upload[url]` | ✅ (either this or `upload[files][]`) | "Upload" from an external URL; POD will attempt to download the file from this URL |
+| `upload[url]` | ✅ (either this or `upload[files][]`) | "Upload" from an external URL; POD will attempt to download the file from this URL. This parameter should only include the URL to the file. POD will determine the content-type from the file extension. |
 | `stream` | (optional) | a locally-defined value used to group multiple uploads together. If omitted, the uploads are placed in the current default stream |
 
 ### Mark a named stream as default stream
