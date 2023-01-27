@@ -23,6 +23,6 @@ While POD will accept MARC in both compressed and uncompressed MARC binary and M
 
 Create a new non-default stream and send a complete set of your records to this stream. We'd generally prefer to receive files with no more than about 100,000 records per file, but this is not an enforced limit. Once a complete set of records is contained by the stream you should begin sending incremental adds, updates, and deletes to this stream. There is no strict rule about the frequency of updates, but most contributors send their updates once daily and this is generally preferred. POD calculates deltas for data consumers once per day so there is no benefit to sending updates more frequently.
 
-# Setting the stream as the default
+# Setting a stream as the default
 
 Once a complete set of records is contained by the stream and incremental updates are successfully being added to your stream, contact a POD administrator. They will mark your stream as the default and start a job to generate the initial full dump of your records for data consumers. Once the full dump has been generated and the stream is marked as the default daily deltas based on the updates received since the last delta will be calculated automatically once each day.
