@@ -10,6 +10,7 @@ The POD Aggregator is an open source system to aggregate MARC bibliographic and 
 
 ## Data provider documentation
 
+* [[Guide for new POD contributors]]
 * [[Data requirements]]
 * [[Uploading data using the API]]
 * [[Streams and their files]]
