@@ -8,7 +8,7 @@ Each organization making data contributions to POD must have an organization acc
 
 # Testing data contributions
 
-The default stream in POD is special. The default stream indicates to consumers that it contains the current complete set of your data. **It is important not to mark a stream as default until it contains a complete set of data from your organization.** It is often desirable when getting started as a POD contributor to create a new test stream that is not the default. You can contribute data to this stream for testing purposes without confusing data consumers. It will also help POD administrators evaluate and identify any data quality and compatibility concerns before a complete set of records is contributed.
+The default stream in POD is special. The default stream indicates to consumers that it contains the current complete set of your data. **It is important not to mark a stream as default until it contains a complete set of data from your organization.** It is often desirable when getting started as a POD contributor to create a new test stream that is not the default. You can contribute data to this stream for testing purposes without confusing data consumers. It will also help POD administrators to evaluate and identify any data quality and compatibility concerns before a complete set of records is contributed.
 
 * [[Streams and their files]]
 * [[Uploading data using the API]]
