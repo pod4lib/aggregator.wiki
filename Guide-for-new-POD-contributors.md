@@ -17,6 +17,8 @@ The default stream in POD is special. The default stream indicates to consumers 
 
 While POD will accept MARC in both compressed and uncompressed MARC binary and MARCXML, we recommend and prefer gzipped MARCXML or gzipped MARC binary. All contributed records must be valid MARC binary or valid MARCXML and encoded as UTF-8.
 
+Delete files must be valid MARC binary (gzipped or not), MARC XML (gzipped or not), or a plain text newline delimited list of 001 ids. **Plain text delete files must not be compressed.** See more details on the [[Data requirements]] page.
+
 * [[Data requirements]]
 
 # Creating and contributing to a production data stream
