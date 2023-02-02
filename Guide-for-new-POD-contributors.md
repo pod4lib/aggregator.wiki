@@ -27,4 +27,4 @@ Create a new non-default stream and send a complete set of your records to this 
 
 # Setting a stream as the default
 
-Once a complete set of records is contained by the stream and incremental updates are successfully being added to your stream, contact a POD administrator. They will mark your stream as the default and start a job to generate the initial full dump of your records for data consumers. Once the full dump has been generated and the stream is marked as the default daily deltas based on the updates received since the last delta will be calculated automatically once each day.
+Once a complete set of records is contained by the stream and incremental updates are successfully being added to your stream, contact a POD administrator. They will mark your stream as the default and start a job to generate the initial full dump of your records for data consumers. Once the full dump has been generated and the stream is marked as the default, daily deltas based on the updates received since the last delta will be calculated automatically once each day.
