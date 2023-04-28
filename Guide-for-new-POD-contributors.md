@@ -23,7 +23,7 @@ Delete files must be valid MARC binary (gzipped or not), MARC XML (gzipped or no
 
 # Creating and contributing to a production data stream
 
-Create a new non-default stream and send a complete set of your records to this stream. We'd generally prefer to receive files with no more than about 100,000 records per file, but this is not an enforced limit. Once a complete set of records is contained by the stream you should begin sending incremental adds, updates, and deletes to this stream. There is no strict rule about the frequency of updates, but most contributors send their updates once daily and this is generally preferred. POD calculates deltas for data consumers once per day so there is no benefit to sending updates more frequently.
+Create a new non-default stream and send a complete set of your records to this stream. We'd generally prefer to receive files with no more than about 200,000 records per file, but this is not an enforced limit. Once a complete set of records is contained by the stream you should begin sending incremental adds, updates, and deletes to this stream. There is no strict rule about the frequency of updates, but most contributors send their updates once daily and this is generally preferred. POD calculates deltas for data consumers once per day so there is no benefit to sending updates more frequently.
 
 # Setting a stream as the default
 
