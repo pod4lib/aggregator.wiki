@@ -5,6 +5,7 @@ POD accepts data in several different formats for MARC full dumps/deltas and del
 * All data MUST be syntactically valid.
 * All data provided by data contributors is understood to comply with the [POD Data Provider & Usage Framework](https://docs.google.com/document/d/1EZG7z_A13jxPfHbYhT7Ae4Ays10fhecqfoGJhqrcjD8/edit).
 * Data uploads are packaged as files, and placed in streams.  See [[Streams and their files]] for more details on the interpretation of files in streams.
+* We recommend contributing files that contain no more than 200,000 records per file for more efficient processing by POD.
 
 # MARC data
 
