@@ -32,9 +32,8 @@ If you want to test sending data to POD without impacting your default stream yo
 | --- | --- | --- | 
 | `stream` |  ✅  | a locally-defined value (see above); by making the stream the "default", it will be exposed for harvesting | 
 
-## Full example
-
-
+## Examples
+### Curl
     # Set up some environment information (and, in reality, consider protecting your ACCESS_TOKEN by some means)
     $ export ORG_CODE="..." # put your organization code (e.g. 'stanford')
     $ export ACCESS_TOKEN="..." # put your access token here
@@ -49,3 +48,31 @@ If you want to test sending data to POD without impacting your default stream yo
     # Make the full dump available for harvesting
     $ curl -X POST -H "Authorization: Bearer $ACCESS_TOKEN" --url https://pod.stanford.edu/organizations/$ORG_CODE/streams/make_default?stream=$STREAM_ID
 
+### Ruby
+    require 'net/http'
+
+    ORG_CODE = '...' # put your organization code (e.g. 'stanford')
+    STREAM_ID = '...' # identifier for the stream
+    ACCESS_TOKEN = '...'# put your access token here
+
+    uri = URI("https://pod.stanford.edu/organizations/#{ORG_CODE}/uploads?stream=#{STREAM_ID}")
+    request = Net::HTTP::Post.new(uri)
+    request['Authorization'] = "Bearer #{ACCESS_TOKEN}"
+    form_data = [['upload[files][]', File.open('/path/to/file.xml')]]
+    request.set_form form_data, 'multipart/form-data'
+    response = Net::HTTP.start(uri.hostname, uri.port, use_ssl: true) do |http|
+       http.request(request)
+    end
+
+### Python
+    require httpx
+
+    ORG_CODE = '...' # put your organization code (e.g. 'stanford')
+    STREAM_ID = '...' # identifier for the stream
+    ACCESS_TOKEN = '...'# put your access token here
+
+    uri = f'https://pod-stage.stanford.edu/organizations/{ORG_CODE}/uploads?stream={STREAM_ID}'
+    headers = {'Authorization': f'Bearer {ACCESS_TOKEN}'}
+    files = { 'upload[files][]': open('/path/to/file.xml', 'rb') }
+    response = httpx.post(uri, files=files, headers=headers)
+    
