@@ -71,7 +71,7 @@ If you want to test sending data to POD without impacting your default stream yo
     STREAM_ID = '...' # identifier for the stream
     ACCESS_TOKEN = '...'# put your access token here
 
-    uri = f'https://pod-stage.stanford.edu/organizations/{ORG_CODE}/uploads?stream={STREAM_ID}'
+    uri = f'https://pod.stanford.edu/organizations/{ORG_CODE}/uploads?stream={STREAM_ID}'
     headers = {'Authorization': f'Bearer {ACCESS_TOKEN}'}
     files = { 'upload[files][]': open('/path/to/file.xml', 'rb') }
     response = httpx.post(uri, files=files, headers=headers)
