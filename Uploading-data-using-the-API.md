@@ -40,13 +40,13 @@ If you want to test sending data to POD without impacting your default stream yo
     $ export STREAM_ID=$(date +%F) #  or some other identifier for the stream
 
     # Upload the e.g. MARC21 files in the current directory in a single upload
-    $ ls -d * | xargs -I{} printf "\-F 'upload[files][]=@%s;type=application/marc' " {} | xargs curl -H "Authorization: Bearer $ACCESS_TOKEN" --url https://pod.stanford.edu/organizations/$ORG_CODE/uploads?stream=$STREAM_ID
+    $ ls -d * | xargs -I{} printf "\-F 'upload[files][]=@%s;type=application/marc' " {} | xargs curl -H "Authorization: Bearer $ACCESS_TOKEN" -H "Accept: application/json" --url https://pod.stanford.edu/organizations/$ORG_CODE/uploads?stream=$STREAM_ID
     # use application/marcxml+xml for MARCXML, and text/plain for newline-delimited deletes.
 
     # OR, upload multiple files in parallel
-    $ ls -d * | xargs -I{} curl -F 'upload[files][]=@{};type=application/marc' -H 'Authorization: Bearer $ACCESS_TOKEN' --url https://pod.stanford.edu/organizations/$ORG_CODE/uploads?stream=$STREAM_ID
+    $ ls -d * | xargs -I{} curl -F 'upload[files][]=@{};type=application/marc' -H 'Authorization: Bearer $ACCESS_TOKEN' -H "Accept: application/json" --url https://pod.stanford.edu/organizations/$ORG_CODE/uploads?stream=$STREAM_ID
     # Make the full dump available for harvesting
-    $ curl -X POST -H "Authorization: Bearer $ACCESS_TOKEN" --url https://pod.stanford.edu/organizations/$ORG_CODE/streams/make_default?stream=$STREAM_ID
+    $ curl -X POST -H "Authorization: Bearer $ACCESS_TOKEN"  -H "Accept: application/json" --url https://pod.stanford.edu/organizations/$ORG_CODE/streams/make_default?stream=$STREAM_ID
 
 ### Ruby
     require 'net/http'
@@ -58,6 +58,7 @@ If you want to test sending data to POD without impacting your default stream yo
     uri = URI("https://pod.stanford.edu/organizations/#{ORG_CODE}/uploads?stream=#{STREAM_ID}")
     request = Net::HTTP::Post.new(uri)
     request['Authorization'] = "Bearer #{ACCESS_TOKEN}"
+    request['Accept'] = 'application/json'
     form_data = [['upload[files][]', File.open('/path/to/file.xml')]]
     request.set_form form_data, 'multipart/form-data'
     response = Net::HTTP.start(uri.hostname, uri.port, use_ssl: true) do |http|
@@ -72,7 +73,9 @@ If you want to test sending data to POD without impacting your default stream yo
     ACCESS_TOKEN = '...'# put your access token here
 
     uri = f'https://pod.stanford.edu/organizations/{ORG_CODE}/uploads?stream={STREAM_ID}'
-    headers = {'Authorization': f'Bearer {ACCESS_TOKEN}'}
+    headers = {'Authorization': f'Bearer {ACCESS_TOKEN}', 'Accept': 'application/json'}
     files = { 'upload[files][]': open('/path/to/file.xml', 'rb') }
     response = httpx.post(uri, files=files, headers=headers)
     
+## Note about Accept headers
+If you do not set an accept header POD will assume you want an HTTP response and upon a successful upload will return a 302 redirect to the upload page. For uploading via a script you can set the Accept header to `application/json` and POD will instead for a successful upload return a 201 response and some JSON with information about the upload.
