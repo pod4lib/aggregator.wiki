@@ -78,4 +78,4 @@ If you want to test sending data to POD without impacting your default stream yo
     response = httpx.post(uri, files=files, headers=headers)
     
 ## Note about Accept headers
-If you do not set an accept header POD will assume you want an HTTP response and upon a successful upload will return a `302` redirect to the upload page. For uploading via a script you can set the Accept header to `application/json` and POD will instead for a successful upload return a `201` response and some JSON with information about the upload.
+If you do not set an `Accept` header POD will assume you want an HTTP response and upon a successful upload will return a `302` redirect to the upload page. For uploading via a script you can set the `Accept` header to `application/json` and POD will for a successful upload return a `201` response and some JSON with information about the upload.
