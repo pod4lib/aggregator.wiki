@@ -21,7 +21,7 @@ POD accepts data in several different formats for MARC full dumps/deltas and del
 | MARC21 binary | Records SHOULD use the UTF-8 character set<br/>Records longer than the 99,999 byte limit MAY be split into multiple MARC records as long as they are physically adjacent in the file and use the have the same MARC 001 value
 | MARC21 binary; gzipped | See MARC21 binary |
 | MARC21 binary; chunked | Multiple files MAY be concatenated together into a single file or uploaded as separate files
-| MARCXML | The file MUST be valid XML and use the MARC21 XML namespace (`http://www.loc.gov/MARC21/slim`).<br/>The file SHOULD start with an XML declaration (e.g. `<?xml version="1.0" ?>`)
+| MARCXML | The file MUST be valid XML and use the MARC21 XML namespace (`http://www.loc.gov/MARC21/slim`).<br/>The file MUST start with an XML declaration (e.g. `<?xml version="1.0" ?>`)
 | MARCXML; gzipped | See MARCXML |
 | MARCXML; chunked | See MARCXML |
 
