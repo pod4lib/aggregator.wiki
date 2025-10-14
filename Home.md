@@ -23,4 +23,4 @@ The POD Aggregator is an open source system to aggregate MARC bibliographic and 
 ## Getting help
 
 * Assistance for data providers, data consumers, or general assistance using the POD Aggregator is available
-* Please contact [pod-support@lists.stanford.edu](mailto:pod-support@lists.stanford.edu) or post in the POD Slack team’s #pod-support channel
+* Please contact [pod-support@lists.stanford.edu](mailto:pod-support@lists.stanford.edu) or post in the [POD Slack](https://pod4lib.slack.com/) team’s #pod-support channel
