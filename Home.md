@@ -22,5 +22,5 @@ The POD Aggregator is an open source system to aggregate MARC bibliographic and 
 * [[Harvesting using OAI-PMH]]
 ## Getting help
 
-* If you need assistance as a data provider for the production data lake, please contact <pod-support@lists.stanford.edu>.
-* If you are a data consumer or need general assistance, please send a message to the [pod-tech Google Group](https://groups.google.com/g/pod-tech) (pod-tech@googlegroups.com) or post in the [POD Slack team](https://pod4lib.slack.com/)'s `#general` channel.
+* Assistance for data providers, data consumers, or general assistance using the POD Aggregator is available
+* Please contact [pod-support@lists.stanford.edu](mailto:pod-support@lists.stanford.edu) or post in the POD Slack team’s #pod-support channel
