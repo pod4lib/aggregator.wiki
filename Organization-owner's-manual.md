@@ -78,3 +78,13 @@ Under "Item information" in this tab, there are four properties that organizatio
 * "Local library" should be filled in with the single-character subfield code used in the field above for specifying the specific local library or collection in which an item is kept, if applicable.
 
 These four properties only specify a small number of details about how providers model item information in their MARC records, but they might be useful for certain reports and automated processing by the POD Aggregator application.  The values of these properties should be consistent with the statements in the document linked under "MARC documentation".
+
+### "Access restrictions" tab
+
+During the 2025 POD work cycle additional access controls were added to POD to enable restricting record download access to particular groups and organizations. These settings can only be modified by POD site admins. If you want to make changes to which groups or organizations have access to your organization's records, please contact [pod-support@lists.stanford.edu](mailto:pod-support@lists.stanford.edu).
+
+Access can either be set to restricted or unrestricted. If access is set to unrestricted then any authenticated POD user will have access to download records from your organization. If access is set to restricted that download access must be granted to specific groups and/or organizations.
+
+The "Access settings" tab displays which groups and organizations have been granted access to download records from your organization. If group access is granted then all members of that group will have access to your records even when direct organization access is not granted.
+
+The "Access summary" tab shows all POD organizations and whether they can access your organization's records. It also explains how that access is granted, either through group membership or because direct access is granted. The table also shows which organizations have allowed your organization to access its records.
